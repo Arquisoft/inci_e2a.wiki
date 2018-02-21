@@ -6,7 +6,7 @@ Actas:
 
 Indice:
 
-0. [Home](https://github.com/Arquisoft/inci_e2a/wiki/Home).
+0. [Home](https://github.com/Arquisoft/inci_e2a/wiki).
 1. [Introducción y Objetivos](https://github.com/Arquisoft/inci_e2a/wiki/Introduccion-y-Objetivos).
 2. [Requisitos](https://github.com/Arquisoft/inci_e2a/wiki/Requisitos).
 3. [Metodología usada](https://github.com/Arquisoft/inci_e2a/wiki/Metodologia-usada).
