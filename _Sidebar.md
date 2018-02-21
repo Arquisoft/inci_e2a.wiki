@@ -1,0 +1,1 @@
+Este es el archivo para la barra lateral.
