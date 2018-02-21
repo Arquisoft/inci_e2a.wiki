@@ -8,7 +8,7 @@ Indice:
 1. [Introducción y Objetivos](https://github.com/Arquisoft/inci_e2a/wiki/Introduccion-y-Objetivos).
 2. [Requisitos](https://github.com/Arquisoft/inci_e2a/wiki/Requisitos).
 3. [Metodología usada](https://github.com/Arquisoft/inci_e2a/wiki/Metodologia-usada).
-4. [Identificación de *Stakeholders*](https://github.com/Arquisoft/inci_e2a/wiki/Identificacion de Stakeholders).
+4. [Identificación de *Stakeholders*](https://github.com/Arquisoft/inci_e2a/wiki/Identificacion-de-Stakeholders).
 5. [Atributos de calidad](https://github.com/Arquisoft/inci_e2a/wiki/Atributos-de-calidad).
 6. [Restricciones](https://github.com/Arquisoft/inci_e2a/wiki/Restricciones).
 7. [Ámbito del sistema y contexto](https://github.com/Arquisoft/inci_e2a/wiki/Ambito-del-sistema-y-contexto).
