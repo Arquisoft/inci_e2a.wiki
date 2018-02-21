@@ -1,1 +1,0 @@
-Estoy probando la wiki como repositorio para trabajar de forma local.
