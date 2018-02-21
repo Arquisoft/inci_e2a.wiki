@@ -1,34 +1,27 @@
 # 2. Requisitos #
 
 El sistema se ha descompuesto en dos módulos iniciales:
-
-· Loader: modulo encargado de cargar datos de los agentes participantes en el sistema para su utilización.
-
-· Agents: modulo encargado de mostrar información sobre los agentes del sistema vía Web.
++ Loader: modulo encargado de cargar datos de los agentes participantes en el sistema para su utilización.
++ Agents: modulo encargado de mostrar información sobre los agentes del sistema vía Web.
 
 ## 2.1. Loader ##
 
 Este módulo se encarga de cargar los datos de los agentes que podrán enviar incidencias al sistema. A diferencia del curso pasado, hay diferentes tipos de agentes: personas físicas, entidades, sensores, etc. Cada tipo de usuario estará identificado por una palabra clave. Ejemplos de identificadores del tipo de agente son: "Ciudadano", "Entidad", "Sensor", etc.
 
 La introducción de los datos se hará a partir de ficheros Excel. Los campos del fichero Excel son diferentes a los del sistema anterior, los campos son:
-
-· Nombre (en el caso de personas, contendrá nombre y apellidos)
-
-· Localización (coordenadas geográficas del agente). Este valor es opcional para personas y entidades. Si no hay localización el valor estará en blanco.
-
-· Email: Correo electrónico de contacto. En el caso de sensores u otro tipo de agentes automáticos, puede ser el correo electrónico de la persona que lo administra.
-
-· Identificador: Identificador del agente. En caso de personas físicas o entidades puede ser el CIF. Este identificador será único en el sistema y será el nombre de usuario.
-
-· Tipo: Número entero que representa el tipo de agente.
++ Nombre (en el caso de personas, contendrá nombre y apellidos)
++ Localización (coordenadas geográficas del agente). Este valor es opcional para personas y entidades. Si no hay localización el valor estará en blanco.
++ Email: Correo electrónico de contacto. En el caso de sensores u otro tipo de agentes automáticos, puede ser el correo electrónico de la persona que lo administra.
++ Identificador: Identificador del agente. En caso de personas físicas o entidades puede ser el CIF. Este identificador será único en el sistema y será el nombre de usuario.
++ Tipo: Número entero que representa el tipo de agente.
 
 Además del fichero Excel que contiene los datos de cada agente, el sistema utilizará un fichero maestro en formato CSV que contiene los tipos de agentes disponibles. El fichero tiene 2 campos separados por comas donde el primer campo es el código numérico y el segundo el nombre del tipo de usuario. Por ejemplo:
 
-1,Person
+1. Person
 
-2,Entity
+2. Entity
 
-3,Sensor
+3. Sensor
 
 Los códigos y tipos de agentes que aparezcan en este fichero maestro pueden variar, y el sistema de carga tendrá en cuenta los códigos numéricos para resolver el tipo de entidad que corresponda.
 
