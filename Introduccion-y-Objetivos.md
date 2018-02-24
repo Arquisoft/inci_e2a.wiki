@@ -1,4 +1,4 @@
-# 1. Introducción y Objetivos
+# 1. Introducción y Objetivos #
 
 El objetivo de este documento es definir la estructura de una arquitectura que se encargará de gestionar una variedad de incidencias con la finalidad de solucionarlas. El sistema aquí descrito tiene como funcionalidad principal gestionar avisos por parte de diferentes agentes, que se listarán más adelante, y mejorar la eficiencia en su resolución.
 
