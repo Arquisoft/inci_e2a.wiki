@@ -2,7 +2,7 @@
 
 Con toda la información anterior se procederá a definir los escenarios de calidad que influencian esta arquitectura.
 
-En las próximas páginas se muestra una tabla con la lista de escenarios identificados.
+Se muestra una tabla con la lista de escenarios identificados.
 
 Número de escenario | Fuente de estímulo | Estímulo | Entorno | Artefacto | Respuesta | Medición de la respuesta | Atributo de calidad afectado
 :-- |:-- |:-- |:-- |:-- |:-- |:-- |:-- |
