@@ -33,7 +33,7 @@ Para esta entrega es necesario implementar los módulos inciManager e inciDashbo
 NombreUsuario@nombreIncidencia@descripcion@localizacion@etiquetas_#1@informacionAdicional_#2@listaCampos_#3@estado@entidadAsignada@comentarioOperario@caducidad
  ~~~
 
-+ Es necesario crear un formulario para rellenar los datos de una incidencia.
++ Se creará un formulario para rellenar los datos de una incidencia.
 + Se creará una vista a modo de historial de incidencias enviadas por un agente.
 + (Opcional) Se creará un chat-bot con preguntas predefinidas para hacer mas dinámica la introdución de datos.
 
