@@ -35,7 +35,3 @@ Para esta entrega es necesario actualizar la documentación para incluir la part
 + Buscar la configuracion para ejecutar las pruebas de *Selenium* con travis.**(por asignar)**
 + Buscar la configuracion para ejecutar las pruebas de *Cucumber* con travis.**(por asignar)**
 + Comprobar que ambos módulos se pueden comunicar por *Kafka*.**(por asignar)**
-+ Revisar funcionalidad campos críticos modulo *InciDashboard*. **(por asignar)**
-+ Añadir historias de usuario con *Cucumber*. **(por asignar)**
-+ Añadir pruebas *JUnit*. **(por asignar)**
-+ Añadir pruebas *Selenium*. **(por asignar)**  
