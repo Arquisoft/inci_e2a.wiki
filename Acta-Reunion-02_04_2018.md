@@ -18,20 +18,20 @@ Para esta entrega es necesario actualizar la documentación para incluir la part
   + Implementación: Jesús García Minas.
   + Pruebas: Pelayo García Torre.
   + Documentación: José Antonio García García.
-  + Encontrar la forma de desplegar una base de datos en un servidor e implementar las conexiones a las mismas. **(por asignar)**
++ Encontrar la forma de desplegar una base de datos en un servidor e implementar las conexiones a las mismas. **(por asignar)**
 + Diagramas BPMN:
   + Agents: Chus + Pelayo
   + Manager: Jose
   + Loader: Peyjo
-  + Dashboard: **(por asignar)**
+  + Dashboard: Pablo
 + Actualizar apartado 9:
-  + Changelog InciManager.**(por asignar)**
-  + Changelog InciDashboard.**(por asignar)**
-  + Punto 9.4: InciManager.**(por asignar)**
-  + Punto 9.5: InciDashboard.**(por asignar)**
-  + Punto 9.6: Vista Paquetes.**(por asignar)**
-  + Punto 9.7: Vista Despliegue.**(por asignar)**
+  + Changelog InciManager. José
+  + Changelog InciDashboard. Cesar
+  + Punto 9.4: InciManager. Chus + Pelayo + José
+  + Punto 9.5: InciDashboard. Peyjo + Cesar + Pablo + Fernando
+  + Punto 9.6: Vista Paquetes. *Todo el equipo*
+  + Punto 9.7: Vista Despliegue. *Todo el equipo*
 + Uso de docker para meter los modulos en contenedores para su despliegue.**(por asignar)**
-+ Buscar la configuracion para ejecutar las pruebas de *Selenium* con travis.**(por asignar)**
-+ Buscar la configuracion para ejecutar las pruebas de *Cucumber* con travis.**(por asignar)**
-+ Comprobar que ambos módulos se pueden comunicar por *Kafka*.**(por asignar)**
++ Buscar la configuracion para ejecutar las pruebas de *Selenium* con travis.Cesar
++ Buscar la configuracion para ejecutar las pruebas de *Cucumber* con travis.Fernando
++ Comprobar que ambos módulos se pueden comunicar por *Kafka*.*Todo el equipo*
