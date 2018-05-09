@@ -4,11 +4,6 @@ Actas:
 - [Reunión 13/03/2018](https://github.com/Arquisoft/inci_e2a/wiki/Acta-Reunion-13_03_2018)
 - [Reunión 02/04/2018](https://github.com/Arquisoft/inci_e2a/wiki/Acta-Reunion-02_04_2018)
 
-Changelog:
-
-- [InciManager](https://github.com/Arquisoft/inci_e2a/wiki/Changelog-InciManager).
-- [InciDashboard](https://github.com/Arquisoft/inci_e2a/wiki/Changelog-InciDashboard).
-
 Indice:
 
 0. [Home](https://github.com/Arquisoft/inci_e2a/wiki).
